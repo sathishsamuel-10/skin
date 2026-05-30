@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinthesis</title>
+    <link rel="stylesheet" href="css/collection.css">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <section class="container-fluid">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="img/logo.png" width="45" class="me-2 rounded-circle">
+                <h2 class="m-0">
+                    <span class="logo-text">Skin</span>thesis
+                </h2>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <section class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav mx-auto fs-5">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="aboutus.html">About us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="collection.html">Collection</a>
+                    </li>
+                </ul>
+
+                <section class="d-flex align-items-center gap-3">
+
+                    <section class="search-box">
+                        <input type="text" placeholder="Search">
+                        <section href="#"><i class="bi bi-search text-dark fs-3"></i></section>
+                    </section>
+
+                    <section class="icon-group d-flex align-items-center">
+                           <a href="signin.html"><i class="bi bi-person"></i></a>
+                        <i class="bi bi-cart3" onclick="toggleSection()"></i>
+                        <span class="badge" id="cartBadge">0</span>
+                    </section>
+
+                </section>
+
+            </section>
+        </section>
+    </nav>
+
+    <!-- banner -->
+    <section class="container-fluid ">
+        <section class="banner-section text-center">
+
+            <section class="col-lg-12 mb-5 ">
+                <img src="img/collection/banner.jpg" class="soap-img" alt="">
+            </section>
+
+            <section class="container text-center">
+                <section class="details">
+
+                    <h1 class="pb-3">"Discover Your Glow — Explore Our Skincare Collections."</h1>
+                    <h2 class="pb-2"> ALL NATURAL</h2>
+                    <p class=" fs-5 fw-bold">Beautiful Collections created for you</p>
+                    <p class="fs-5">We feature beautiful collections of organic skincare products that have been made
+                        using 100% pure
+                        essential oils.</p>
+                </section>
+            </section>
+
+            <!--soap cart -->
+            <section class="container-fluid">
+                <section class="row g-5 justify-content-center">
+
+                    <section class="col-lg-6 col-md-6 pt-3">
+                        <section class="soap-card">
+                            <img src="img/collection/card/soap-1.jpg" alt="Soap Image">
+                        </section>
+                    </section>
+
+                    <section class="col-lg-6 col-md-6 pt-3">
+                        <section class="soap-card">
+                            <img src="img/collection/card/soap-2.jpg" alt="Soap Image">
+                        </section>
+                    </section>
+
+                    <!-- soap cards details -->
+
+
+                    <section class="container-fluid">
+                        <section class="row g-5 justify-content-center">
+
+                            <!-- layer 1 -->
+
+                            <section class="col-lg-6 col-md-6 pt-3">
+                                <section class="soap-cardtext">
+                                    <h3>Face Care</h3>
+                                    <p>Skin care line is made using nutrient-rich, quality ingredients with zero toxins
+                                        and fillers. The best part is that it works. Every ingredient we select has a
+                                        very specific purpose for your skin and is proudly listed on the label.</p>
+                                </section>
+                            </section>
+
+                            <section class="col-lg-6 col-md-6 pt-5">
+                                <section class="soap-card">
+                                    <img src="img/collection/card/soap-3.jpg" alt="Soap Image">
+                                </section>
+                            </section>
+
+                            <!-- layer 2 -->
+
+                            <section class="col-lg-6 col-md-6 pt-5">
+                                <section class="soap-card">
+                                    <img src="img/collection/card/soap-4.jpg" alt="Soap Image">
+                                </section>
+                            </section>
+
+                            <section class="col-lg-6 col-md-6 pt-3">
+                                <section class="soap-cardtext">
+                                    <h3>Natural Soap</h3>
+                                    <p>Each natural soap bar was designed with a perfect blend of pure, organic and
+                                        natural elements, giving you the ultimate, indulgent at-home spa experience. We
+                                        use certified sustainable ingredients.</p>
+                                </section>
+                            </section>
+
+                            <!-- layer 3 -->
+
+                            <section class="col-lg-6 col-md-6 pt-3">
+                                <section class="soap-cardtext">
+                                    <h3>Body Care</h3>
+                                    <p>Palm oil free, with olive oil, rice bran oil, coconut oil and cocoa butter.
+                                        Scented with our own blends of essential oils and coloured with clays and oxides
+                                        featuring natural and organic ingredients.</p>
+                                </section>
+                            </section>
+
+                            <section class="col-lg-6 col-md-6 pt-5">
+                                <section class="soap-card">
+                                    <img src="img/collection/card/soap-5.jpg" alt="Soap Image">
+                                </section>
+                            </section>
+                    </section>
+                </section>
+
+
+                <!-- footer -->
+
+                <footer class="footer">
+                    <section class="container-fluid px-lg-5">
+
+                        <!-- Logo -->
+                        <section class="footer-logo">
+
+                            <section class="logo-circle">
+                                <img src="img/logo.png" width="45" class="me-2 rounded-circle">
+                            </section>
+
+                            <section>
+                                <h1 class="brand-title">Skinthesis</h1>
+                                <p class="brand-subtitle">2025 Skinthesis Limited</p>
+                            </section>
+
+                        </section>
+
+                        <!-- Footer Links -->
+                        <section class="row">
+
+                            <!-- Company -->
+                            <section class="col-lg-2 col-md-6">
+                                <h3 class="footer-heading">Company</h3>
+
+                                <ul class="footer-links">
+                                    <li><a href="#">About us</a></li>
+                                    <li><a href="#">Skinthesis corporate</a></li>
+                                    <li><a href="#">Careers</a></li>
+                                    <li><a href="#">Team</a></li>
+                                </ul>
+                            </section>
+
+                            <!-- Contact -->
+                            <section class="col-lg-2 col-md-6">
+                                <h3 class="footer-heading">Contact us</h3>
+
+                                <ul class="footer-links">
+                                    <li><a href="#">Help & Support</a></li>
+                                    <li><a href="#">Partner with us</a></li>
+                                    <li><a href="#">Ride with us</a></li>
+                                </ul>
+                            </section>
+
+                            <!-- Available -->
+                            <section class="col-lg-2 col-md-6">
+                                <h3 class="footer-heading">Available in</h3>
+
+                                <ul class="footer-links">
+                                    <li><a href="#">Coimbatore</a></li>
+                                    <li><a href="#">Bengaluru</a></li>
+                                    <li><a href="#">Chennai</a></li>
+                                    <li><a href="#">Kolkata</a></li>
+                                </ul>
+                            </section>
+
+                            <!-- Legal -->
+                            <section class="col-lg-2 col-md-6">
+                                <h3 class="footer-heading">Legal</h3>
+
+                                <ul class="footer-links">
+                                    <li><a href="#">Terms & Conditions</a></li>
+                                    <li><a href="#">Cookie policy</a></li>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                </ul>
+                            </section>
+
+                            <!-- Information -->
+                            <section class="col-lg-2 col-md-6">
+                                <h3 class="footer-heading">Information</h3>
+
+                                <ul class="footer-links">
+                                    <li><a href="#">Location</a></li>
+                                    <li><a href="#">Email</a></li>
+                                    <li><a href="#">Social Media</a></li>
+                                </ul>
+
+                                <!-- Social Icons -->
+                                <section class="social-icons">
+
+                                    <a href="#" class="instagram">
+                                        <i class="bi bi-instagram"></i>
+                                    </a>
+
+                                    <a href="#" class="facebook">
+                                        <i class="bi bi-facebook"></i>
+                                    </a>
+
+                                    <a href="#" class="whatsapp">
+                                        <i class="bi bi-whatsapp"></i>
+                                    </a>
+
+                                </section>
+                            </section>
+
+                        </section>
+
+                        <!-- Bottom Section -->
+                        <section class="row align-items-center footer-bottom">
+
+                            <section class="col-lg-4">
+                                <h2 class="experience-text fs-3">
+                                    For better experience , download the app now <i
+                                        class='bx bxs-right-arrow-circle'></i>
+                                </h2>
+                            </section>
+
+                            <section class="col-lg-8">
+
+                                <section class="store-buttons">
+
+                                    <!-- Google Play -->
+                                    <section class="store-btn">
+
+                                        <i class="bi bi-google-play"></i>
+
+                                        <section class="store-text">
+                                            <small>Get it on</small>
+                                            <span>Google play</span>
+                                        </section>
+
+                                    </section>
+
+                                    <!-- App Store -->
+                                    <section class="store-btn">
+
+                                        <i class="bi bi-apple"></i>
+
+                                        <section class="store-text">
+                                            <small>Download on the</small>
+                                            <span>App Store</span>
+                                        </section>
+
+                                    </section>
+
+                                </section>
+
+                            </section>
+
+                        </section>
+
+                    </section>
+                    <section class="container">
+                </footer>
+            </section>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <!-- <script src="js/index.js"></script> -->
+
+
+</body>
+
+</html>

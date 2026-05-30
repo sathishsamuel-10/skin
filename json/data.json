@@ -1,0 +1,112 @@
+[
+    {
+        "category": "soap section",
+        "products": [
+            {
+                "id": 1,
+                "name": "Cucumber Soap",
+                "price": 50,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (1).jpg"
+            },
+            {
+                "id": 2,
+                "name": "Coconut Milk Soap",
+                "price": 60,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (2).jpg"
+            },
+            {
+                "id": 3,
+                "name": "Herbal bath Soap",
+                "price": 50,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (3).jpg"
+            },
+            {
+                "id": 4,
+                "name": "Safftron Soap",
+                "price": 60,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (4).jpg"
+            },
+            {
+                "id": 5,
+                "name": "Champa Milk Soap",
+                "price": 80,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (5).jpg"
+            },
+            {
+                "id": 6,
+                "name": "Facial Soap",
+                "price": 40,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (11).jpg"
+            },
+            {
+                "id": 7,
+                "name": "Geranium Soap",
+                "price": 60,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (7).jpg"
+            },
+            {
+                "id": 8,
+                "name": "jasmine Soap",
+                "price": 75,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (1).jpg"
+            },
+            {
+                "id": 9,
+                "name": "lavender Soap",
+                "price": 50,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (9).jpg"
+            },
+            {
+                "id": 10,
+                "name": "Sandal Soap",
+                "price": 60,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (10).jpg"
+            },
+            {
+                "id": 11,
+                "name": "Turmeric Soap",
+                "price": 85,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (11).jpg"
+            },
+            {
+                "id": 12,
+                "name": "Vanilla Milk Soap",
+                "price": 80,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (12).jpg"
+            },
+            {
+                "id": 13,
+                "name": "Vetiver  Soap",
+                "price": 60,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (13).jpg"
+            },
+            {
+                "id": 14,
+                "name": "Kewda Milk Soap",
+                "price": 80,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (4).jpg"
+            },
+            {
+                "id": 15,
+                "name": "Neem Soap",
+                "price": 70,
+                "star": "★★★★★",
+                "image": "img/shop/card/soap (5).jpg"
+            }
+        ]
+    }
+]
